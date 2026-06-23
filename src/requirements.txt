@@ -1,0 +1,10 @@
+Django
+psycopg[binary]
+djangorestframework
+djangorestframework-simplejwt
+django-redis>=5.4.0
+django-silk
+stripe
+celery
+django-celery-results
+drf_spectacular
